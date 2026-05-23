@@ -1,0 +1,90 @@
+.footer-jeneral__container{
+    background-color: white;
+}
+
+.footer-general--container{
+    background-color: white;
+    display: flex;
+    padding-top: 85px;
+    gap: 150px;
+    /* justify-content: space-between; */
+
+}
+.footer-section{
+    font-family: "Poppins", sans-serif;
+    display: flex;
+    flex-direction: column;
+    gap: 32px;
+    width: 50%;
+    margin-bottom: 79px;
+}
+.title-h2{
+    font-size: 20px;
+    color: #2947A9;
+}
+.text-p{
+    font-size: 20px;
+    font-weight: 400;
+}
+.footer-box{
+    display: flex;
+    gap: 13px;
+
+}
+.footer-box-2{
+    display: flex;
+    gap: 34px;
+}
+.footer-box-3{
+    display: flex;
+    gap: 41px;
+}
+.footer-input{
+    width: 50%;
+    margin-bottom: 79px;
+
+}
+.input-footer{
+    color: #A3AAC2;
+    border: 1px solid #A3AAC2;
+    border-radius: 4px;
+    padding-left: 8px;
+    font-size: 18px;
+}
+::placeholder{
+    color: #A3AAC2;
+}
+.footer-btn{
+    width: 136px;
+    height: 41px;
+    border: none;
+    border-radius: 4px;
+    background-color:#F9995D;
+    color: white;
+    font-size: 18px;
+    margin-bottom: 25px;
+}
+.newsletter{
+    font-size: 20px;
+    color: #2947A9;
+    font-family: "Poppins", sans-serif;
+    margin-bottom: 20px;
+    cursor:pointer;
+
+
+}
+.social{
+    font-size: 20px;
+    color: #2947A9;
+    font-family: "Poppins", sans-serif;
+    cursor:pointer;
+}
+.footer-icon{
+    margin-top: 43px;
+}
+.end-footer__container{
+    background-color: #2947A9;
+    padding-block: 25px 26px;
+    color: white;
+
+}

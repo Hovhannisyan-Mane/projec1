@@ -1,0 +1,13 @@
+body{
+    /* display: grid; */
+    /* grid-template-rows: auto 1fr auto; */
+    min-height: 100vh;
+}
+[class*=__container]{
+    max-width: 1500px;
+     margin-inline: auto;
+}
+[class*=--container]{
+    max-width: 1100px;
+     margin-inline: auto;
+}
